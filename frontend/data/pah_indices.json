@@ -1,0 +1,86 @@
+[
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "Sum_12_PAH_soil": 130.36,
+    "Carcinogenic_PAH_sum": 10.96,
+    "BaP_TEQ": 4.65619
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "Sum_12_PAH_soil": 130.36,
+    "Carcinogenic_PAH_sum": 10.96,
+    "BaP_TEQ": 4.65619
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "Sum_12_PAH_soil": 161.62,
+    "Carcinogenic_PAH_sum": 12.13,
+    "BaP_TEQ": 5.14717
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "Sum_12_PAH_soil": 161.62,
+    "Carcinogenic_PAH_sum": 12.13,
+    "BaP_TEQ": 5.14717
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "Sum_12_PAH_soil": 153.12,
+    "Carcinogenic_PAH_sum": 11.59,
+    "BaP_TEQ": 4.93887
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "Sum_12_PAH_soil": 153.12,
+    "Carcinogenic_PAH_sum": 11.59,
+    "BaP_TEQ": 4.93887
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "Sum_12_PAH_soil": 130.01,
+    "Carcinogenic_PAH_sum": 10.28,
+    "BaP_TEQ": 4.38692
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "Sum_12_PAH_soil": 130.01,
+    "Carcinogenic_PAH_sum": 10.28,
+    "BaP_TEQ": 4.38692
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "Sum_12_PAH_soil": 155.31,
+    "Carcinogenic_PAH_sum": 11.57,
+    "BaP_TEQ": 4.82323
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "Sum_12_PAH_soil": 155.31,
+    "Carcinogenic_PAH_sum": 11.57,
+    "BaP_TEQ": 4.82323
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "Sum_12_PAH_soil": 158.15,
+    "Carcinogenic_PAH_sum": 12.21,
+    "BaP_TEQ": 4.84481
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "Sum_12_PAH_soil": 158.15,
+    "Carcinogenic_PAH_sum": 12.21,
+    "BaP_TEQ": 4.84481
+  }
+]

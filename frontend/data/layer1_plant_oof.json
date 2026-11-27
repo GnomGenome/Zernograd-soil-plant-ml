@@ -1,0 +1,146 @@
+[
+  {
+    "treatment": "Control",
+    "phase": "Tillering",
+    "oof_plant_length": 27.8587223731,
+    "oof_plant_mass": 1.5093284719
+  },
+  {
+    "treatment": "Control",
+    "phase": "Stem_elongation",
+    "oof_plant_length": 46.1565684352,
+    "oof_plant_mass": 2.7610450235
+  },
+  {
+    "treatment": "Control",
+    "phase": "Heading",
+    "oof_plant_length": 56.7790731302,
+    "oof_plant_mass": 4.2547141693
+  },
+  {
+    "treatment": "Control",
+    "phase": "Full_maturity",
+    "oof_plant_length": 70.0839149024,
+    "oof_plant_mass": 4.9321881246
+  },
+  {
+    "treatment": "Biochar_powder",
+    "phase": "Tillering",
+    "oof_plant_length": 28.5320679104,
+    "oof_plant_mass": 1.5234609779
+  },
+  {
+    "treatment": "Biochar_powder",
+    "phase": "Stem_elongation",
+    "oof_plant_length": 47.2096402972,
+    "oof_plant_mass": 2.8432193602
+  },
+  {
+    "treatment": "Biochar_powder",
+    "phase": "Heading",
+    "oof_plant_length": 62.9849970244,
+    "oof_plant_mass": 4.6986860723
+  },
+  {
+    "treatment": "Biochar_powder",
+    "phase": "Full_maturity",
+    "oof_plant_length": 69.4441830582,
+    "oof_plant_mass": 5.2237844888
+  },
+  {
+    "treatment": "Biochar_granules",
+    "phase": "Tillering",
+    "oof_plant_length": 18.7015943829,
+    "oof_plant_mass": 0.540947723
+  },
+  {
+    "treatment": "Biochar_granules",
+    "phase": "Stem_elongation",
+    "oof_plant_length": 39.9029607915,
+    "oof_plant_mass": 1.8508261205
+  },
+  {
+    "treatment": "Biochar_granules",
+    "phase": "Heading",
+    "oof_plant_length": 59.9625171901,
+    "oof_plant_mass": 4.414759581
+  },
+  {
+    "treatment": "Biochar_granules",
+    "phase": "Full_maturity",
+    "oof_plant_length": 73.356890251,
+    "oof_plant_mass": 5.3217581624
+  },
+  {
+    "treatment": "Bioprep",
+    "phase": "Tillering",
+    "oof_plant_length": 23.9592248726,
+    "oof_plant_mass": 0.6996926965
+  },
+  {
+    "treatment": "Bioprep",
+    "phase": "Stem_elongation",
+    "oof_plant_length": 39.833908769,
+    "oof_plant_mass": 1.6504136572
+  },
+  {
+    "treatment": "Bioprep",
+    "phase": "Heading",
+    "oof_plant_length": 59.0591121022,
+    "oof_plant_mass": 3.7347708255
+  },
+  {
+    "treatment": "Bioprep",
+    "phase": "Full_maturity",
+    "oof_plant_length": 66.434546188,
+    "oof_plant_mass": 4.5370068209
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "phase": "Tillering",
+    "oof_plant_length": 26.7109298952,
+    "oof_plant_mass": 1.3746829558
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "phase": "Stem_elongation",
+    "oof_plant_length": 46.656323622,
+    "oof_plant_mass": 2.8203200299
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "phase": "Heading",
+    "oof_plant_length": 65.0473187358,
+    "oof_plant_mass": 4.6969557777
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "phase": "Full_maturity",
+    "oof_plant_length": 73.7754349713,
+    "oof_plant_mass": 5.9839652466
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "phase": "Tillering",
+    "oof_plant_length": 26.4280527311,
+    "oof_plant_mass": 1.6667666238
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "phase": "Stem_elongation",
+    "oof_plant_length": 42.3181137732,
+    "oof_plant_mass": 2.6884092239
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "phase": "Heading",
+    "oof_plant_length": 61.3293177626,
+    "oof_plant_mass": 4.8158611464
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "phase": "Full_maturity",
+    "oof_plant_length": 73.5964824595,
+    "oof_plant_mass": 5.875697244
+  }
+]

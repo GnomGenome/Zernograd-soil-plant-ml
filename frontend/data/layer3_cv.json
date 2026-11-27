@@ -1,0 +1,128 @@
+[
+  {
+    "target": "Plant_length_maturity",
+    "model": "Ridge_L2",
+    "R2_LOOCV": -0.7757,
+    "RMSE": 2.3404,
+    "MAE": 1.8195
+  },
+  {
+    "target": "Plant_length_maturity",
+    "model": "RandomForest_shallow",
+    "R2_LOOCV": -0.5565,
+    "RMSE": 2.1912,
+    "MAE": 1.7615
+  },
+  {
+    "target": "Root_length_maturity",
+    "model": "Ridge_L2",
+    "R2_LOOCV": -0.4718,
+    "RMSE": 1.5179,
+    "MAE": 1.2195
+  },
+  {
+    "target": "Root_length_maturity",
+    "model": "RandomForest_shallow",
+    "R2_LOOCV": -0.174,
+    "RMSE": 1.3557,
+    "MAE": 0.9162
+  },
+  {
+    "target": "Plant_mass_maturity",
+    "model": "Ridge_L2",
+    "R2_LOOCV": 0.6082,
+    "RMSE": 0.1798,
+    "MAE": 0.119
+  },
+  {
+    "target": "Plant_mass_maturity",
+    "model": "RandomForest_shallow",
+    "R2_LOOCV": 0.178,
+    "RMSE": 0.2604,
+    "MAE": 0.2159
+  },
+  {
+    "target": "Root_mass_maturity",
+    "model": "Ridge_L2",
+    "R2_LOOCV": 0.6271,
+    "RMSE": 0.0564,
+    "MAE": 0.0469
+  },
+  {
+    "target": "Root_mass_maturity",
+    "model": "RandomForest_shallow",
+    "R2_LOOCV": -0.0019,
+    "RMSE": 0.0925,
+    "MAE": 0.0901
+  },
+  {
+    "target": "Grain_N",
+    "model": "Ridge_L2",
+    "R2_LOOCV": 0.2118,
+    "RMSE": 0.0813,
+    "MAE": 0.0685
+  },
+  {
+    "target": "Grain_N",
+    "model": "RandomForest_shallow",
+    "R2_LOOCV": -0.3878,
+    "RMSE": 0.1079,
+    "MAE": 0.0853
+  },
+  {
+    "target": "Grain_P2O5",
+    "model": "Ridge_L2",
+    "R2_LOOCV": 0.4792,
+    "RMSE": 0.0436,
+    "MAE": 0.0285
+  },
+  {
+    "target": "Grain_P2O5",
+    "model": "RandomForest_shallow",
+    "R2_LOOCV": 0.2339,
+    "RMSE": 0.0529,
+    "MAE": 0.0445
+  },
+  {
+    "target": "Grain_K2O",
+    "model": "Ridge_L2",
+    "R2_LOOCV": 0.6753,
+    "RMSE": 0.0182,
+    "MAE": 0.0148
+  },
+  {
+    "target": "Grain_K2O",
+    "model": "RandomForest_shallow",
+    "R2_LOOCV": 0.0083,
+    "RMSE": 0.0318,
+    "MAE": 0.0255
+  },
+  {
+    "target": "Grain_Protein",
+    "model": "Ridge_L2",
+    "R2_LOOCV": 0.3552,
+    "RMSE": 0.311,
+    "MAE": 0.2157
+  },
+  {
+    "target": "Grain_Protein",
+    "model": "RandomForest_shallow",
+    "R2_LOOCV": -0.0628,
+    "RMSE": 0.3993,
+    "MAE": 0.3184
+  },
+  {
+    "target": "Grain_Starch",
+    "model": "Ridge_L2",
+    "R2_LOOCV": -0.6297,
+    "RMSE": 0.3345,
+    "MAE": 0.284
+  },
+  {
+    "target": "Grain_Starch",
+    "model": "RandomForest_shallow",
+    "R2_LOOCV": -0.6517,
+    "RMSE": 0.3368,
+    "MAE": 0.2743
+  }
+]
