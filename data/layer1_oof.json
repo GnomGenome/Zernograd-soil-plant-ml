@@ -1,0 +1,482 @@
+[
+  {
+    "treatment": "Control",
+    "phase": "Tillering",
+    "depth": "0-20",
+    "oof_bacteria": 127.1022571512,
+    "oof_actual_dehydrogenase": 42.7349862417,
+    "oof_potential_dehydrogenase": 83.2757625783,
+    "oof_basal_respiration": 1.9782716154,
+    "oof_sir_respiration": 21.3062064049
+  },
+  {
+    "treatment": "Control",
+    "phase": "Stem_elongation",
+    "depth": "0-20",
+    "oof_bacteria": 116.7350257659,
+    "oof_actual_dehydrogenase": 38.1333314768,
+    "oof_potential_dehydrogenase": 77.1723235901,
+    "oof_basal_respiration": 2.1374758992,
+    "oof_sir_respiration": 33.2123124612
+  },
+  {
+    "treatment": "Control",
+    "phase": "Heading",
+    "depth": "0-20",
+    "oof_bacteria": 110.1363225191,
+    "oof_actual_dehydrogenase": 33.8841400827,
+    "oof_potential_dehydrogenase": 70.3449127135,
+    "oof_basal_respiration": 2.7832447297,
+    "oof_sir_respiration": 21.4064628521
+  },
+  {
+    "treatment": "Control",
+    "phase": "Full_maturity",
+    "depth": "0-20",
+    "oof_bacteria": 113.7022352897,
+    "oof_actual_dehydrogenase": 31.147466324,
+    "oof_potential_dehydrogenase": 72.7226443385,
+    "oof_basal_respiration": 1.5548228424,
+    "oof_sir_respiration": 18.2017720544
+  },
+  {
+    "treatment": "Control",
+    "phase": "Tillering",
+    "depth": "20-40",
+    "oof_bacteria": 50.261670886,
+    "oof_actual_dehydrogenase": 40.8734149028,
+    "oof_potential_dehydrogenase": 74.3048062291,
+    "oof_basal_respiration": 1.6907940202,
+    "oof_sir_respiration": 22.3521205794
+  },
+  {
+    "treatment": "Control",
+    "phase": "Stem_elongation",
+    "depth": "20-40",
+    "oof_bacteria": 49.7219078657,
+    "oof_actual_dehydrogenase": 36.4642948461,
+    "oof_potential_dehydrogenase": 74.105397115,
+    "oof_basal_respiration": 1.4055616716,
+    "oof_sir_respiration": 28.7073299655
+  },
+  {
+    "treatment": "Control",
+    "phase": "Heading",
+    "depth": "20-40",
+    "oof_bacteria": 52.5257693015,
+    "oof_actual_dehydrogenase": 37.8656423161,
+    "oof_potential_dehydrogenase": 70.3678630374,
+    "oof_basal_respiration": 3.4320437955,
+    "oof_sir_respiration": 17.0110422157
+  },
+  {
+    "treatment": "Control",
+    "phase": "Full_maturity",
+    "depth": "20-40",
+    "oof_bacteria": 47.8747500374,
+    "oof_actual_dehydrogenase": 36.5607165591,
+    "oof_potential_dehydrogenase": 60.380827129,
+    "oof_basal_respiration": 0.4787794714,
+    "oof_sir_respiration": 18.9356962211
+  },
+  {
+    "treatment": "Biochar_powder",
+    "phase": "Tillering",
+    "depth": "0-20",
+    "oof_bacteria": 136.7380951743,
+    "oof_actual_dehydrogenase": 51.5594704736,
+    "oof_potential_dehydrogenase": 81.3663933163,
+    "oof_basal_respiration": 2.2268992091,
+    "oof_sir_respiration": 29.4043263644
+  },
+  {
+    "treatment": "Biochar_powder",
+    "phase": "Stem_elongation",
+    "depth": "0-20",
+    "oof_bacteria": 131.8358567544,
+    "oof_actual_dehydrogenase": 49.166761797,
+    "oof_potential_dehydrogenase": 74.414365936,
+    "oof_basal_respiration": 2.045121377,
+    "oof_sir_respiration": 33.0456532531
+  },
+  {
+    "treatment": "Biochar_powder",
+    "phase": "Heading",
+    "depth": "0-20",
+    "oof_bacteria": 123.6349090271,
+    "oof_actual_dehydrogenase": 39.9808167074,
+    "oof_potential_dehydrogenase": 66.9454906338,
+    "oof_basal_respiration": 5.0329677707,
+    "oof_sir_respiration": 18.7980144645
+  },
+  {
+    "treatment": "Biochar_powder",
+    "phase": "Full_maturity",
+    "depth": "0-20",
+    "oof_bacteria": 113.2128903763,
+    "oof_actual_dehydrogenase": 27.4828678955,
+    "oof_potential_dehydrogenase": 66.4088492445,
+    "oof_basal_respiration": 1.3111070464,
+    "oof_sir_respiration": 19.2541600365
+  },
+  {
+    "treatment": "Biochar_powder",
+    "phase": "Tillering",
+    "depth": "20-40",
+    "oof_bacteria": 61.7215787642,
+    "oof_actual_dehydrogenase": 40.9582506022,
+    "oof_potential_dehydrogenase": 73.333700601,
+    "oof_basal_respiration": 1.4001617239,
+    "oof_sir_respiration": 19.4124665997
+  },
+  {
+    "treatment": "Biochar_powder",
+    "phase": "Stem_elongation",
+    "depth": "20-40",
+    "oof_bacteria": 55.1818092698,
+    "oof_actual_dehydrogenase": 32.6230685814,
+    "oof_potential_dehydrogenase": 73.4296914257,
+    "oof_basal_respiration": 1.5819052636,
+    "oof_sir_respiration": 26.2090501541
+  },
+  {
+    "treatment": "Biochar_powder",
+    "phase": "Heading",
+    "depth": "20-40",
+    "oof_bacteria": 43.2540320554,
+    "oof_actual_dehydrogenase": 29.4309144185,
+    "oof_potential_dehydrogenase": 68.1673271952,
+    "oof_basal_respiration": 3.0856002725,
+    "oof_sir_respiration": 10.1388210099
+  },
+  {
+    "treatment": "Biochar_powder",
+    "phase": "Full_maturity",
+    "depth": "20-40",
+    "oof_bacteria": 45.6536608432,
+    "oof_actual_dehydrogenase": 21.984757907,
+    "oof_potential_dehydrogenase": 64.0966462763,
+    "oof_basal_respiration": 0.7108451441,
+    "oof_sir_respiration": 12.8220764179
+  },
+  {
+    "treatment": "Biochar_granules",
+    "phase": "Tillering",
+    "depth": "0-20",
+    "oof_bacteria": 174.7634798729,
+    "oof_actual_dehydrogenase": 57.0090733399,
+    "oof_potential_dehydrogenase": 77.0141219743,
+    "oof_basal_respiration": 1.6565462227,
+    "oof_sir_respiration": 28.7895488783
+  },
+  {
+    "treatment": "Biochar_granules",
+    "phase": "Stem_elongation",
+    "depth": "0-20",
+    "oof_bacteria": 156.254172089,
+    "oof_actual_dehydrogenase": 51.7041239041,
+    "oof_potential_dehydrogenase": 73.7393662639,
+    "oof_basal_respiration": 1.324102685,
+    "oof_sir_respiration": 28.860004593
+  },
+  {
+    "treatment": "Biochar_granules",
+    "phase": "Heading",
+    "depth": "0-20",
+    "oof_bacteria": 148.9511610584,
+    "oof_actual_dehydrogenase": 52.9234438234,
+    "oof_potential_dehydrogenase": 73.9822030152,
+    "oof_basal_respiration": 4.657451551,
+    "oof_sir_respiration": 26.2166360207
+  },
+  {
+    "treatment": "Biochar_granules",
+    "phase": "Full_maturity",
+    "depth": "0-20",
+    "oof_bacteria": 133.3119508936,
+    "oof_actual_dehydrogenase": 30.3845418949,
+    "oof_potential_dehydrogenase": 65.7784720859,
+    "oof_basal_respiration": 1.1030810135,
+    "oof_sir_respiration": 21.6962747516
+  },
+  {
+    "treatment": "Biochar_granules",
+    "phase": "Tillering",
+    "depth": "20-40",
+    "oof_bacteria": 49.0457228077,
+    "oof_actual_dehydrogenase": 39.224046794,
+    "oof_potential_dehydrogenase": 71.8181459209,
+    "oof_basal_respiration": 1.0874969103,
+    "oof_sir_respiration": 18.7472705475
+  },
+  {
+    "treatment": "Biochar_granules",
+    "phase": "Stem_elongation",
+    "depth": "20-40",
+    "oof_bacteria": 52.0609719419,
+    "oof_actual_dehydrogenase": 38.7781068167,
+    "oof_potential_dehydrogenase": 76.2385894143,
+    "oof_basal_respiration": 1.1722256213,
+    "oof_sir_respiration": 25.215654638
+  },
+  {
+    "treatment": "Biochar_granules",
+    "phase": "Heading",
+    "depth": "20-40",
+    "oof_bacteria": 37.5430039702,
+    "oof_actual_dehydrogenase": 40.1391419501,
+    "oof_potential_dehydrogenase": 77.730722023,
+    "oof_basal_respiration": 2.7544891788,
+    "oof_sir_respiration": 12.873670374
+  },
+  {
+    "treatment": "Biochar_granules",
+    "phase": "Full_maturity",
+    "depth": "20-40",
+    "oof_bacteria": 41.6999609688,
+    "oof_actual_dehydrogenase": 25.468912118,
+    "oof_potential_dehydrogenase": 68.01539602,
+    "oof_basal_respiration": 0.597336277,
+    "oof_sir_respiration": 15.0904782926
+  },
+  {
+    "treatment": "Bioprep",
+    "phase": "Tillering",
+    "depth": "0-20",
+    "oof_bacteria": 149.6056028277,
+    "oof_actual_dehydrogenase": 49.8304081501,
+    "oof_potential_dehydrogenase": 74.1847277643,
+    "oof_basal_respiration": 0.9269351678,
+    "oof_sir_respiration": 23.302151677
+  },
+  {
+    "treatment": "Bioprep",
+    "phase": "Stem_elongation",
+    "depth": "0-20",
+    "oof_bacteria": 152.783379415,
+    "oof_actual_dehydrogenase": 46.4189917827,
+    "oof_potential_dehydrogenase": 72.3939028811,
+    "oof_basal_respiration": 1.3960622293,
+    "oof_sir_respiration": 30.8389917888
+  },
+  {
+    "treatment": "Bioprep",
+    "phase": "Heading",
+    "depth": "0-20",
+    "oof_bacteria": 137.5370034577,
+    "oof_actual_dehydrogenase": 37.5229788993,
+    "oof_potential_dehydrogenase": 68.592913389,
+    "oof_basal_respiration": 3.7677149865,
+    "oof_sir_respiration": 24.4259172953
+  },
+  {
+    "treatment": "Bioprep",
+    "phase": "Full_maturity",
+    "depth": "0-20",
+    "oof_bacteria": 130.8649875846,
+    "oof_actual_dehydrogenase": 30.1274337781,
+    "oof_potential_dehydrogenase": 63.2723607446,
+    "oof_basal_respiration": 1.268452902,
+    "oof_sir_respiration": 25.6333783656
+  },
+  {
+    "treatment": "Bioprep",
+    "phase": "Tillering",
+    "depth": "20-40",
+    "oof_bacteria": 50.943269561,
+    "oof_actual_dehydrogenase": 44.7344599186,
+    "oof_potential_dehydrogenase": 80.2391592781,
+    "oof_basal_respiration": 0.005052373,
+    "oof_sir_respiration": 15.4068367948
+  },
+  {
+    "treatment": "Bioprep",
+    "phase": "Stem_elongation",
+    "depth": "20-40",
+    "oof_bacteria": 48.4220768057,
+    "oof_actual_dehydrogenase": 37.5944185074,
+    "oof_potential_dehydrogenase": 76.3009832027,
+    "oof_basal_respiration": 0.3458033276,
+    "oof_sir_respiration": 24.3678418085
+  },
+  {
+    "treatment": "Bioprep",
+    "phase": "Heading",
+    "depth": "20-40",
+    "oof_bacteria": 65.2467293726,
+    "oof_actual_dehydrogenase": 33.2546816944,
+    "oof_potential_dehydrogenase": 71.0860298069,
+    "oof_basal_respiration": 2.6775749821,
+    "oof_sir_respiration": 15.4281356648
+  },
+  {
+    "treatment": "Bioprep",
+    "phase": "Full_maturity",
+    "depth": "20-40",
+    "oof_bacteria": 44.0345852112,
+    "oof_actual_dehydrogenase": 30.4521032571,
+    "oof_potential_dehydrogenase": 65.9726785038,
+    "oof_basal_respiration": 0.3515294067,
+    "oof_sir_respiration": 8.7474066771
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "phase": "Tillering",
+    "depth": "0-20",
+    "oof_bacteria": 126.9964098568,
+    "oof_actual_dehydrogenase": 49.3851869204,
+    "oof_potential_dehydrogenase": 82.0873094469,
+    "oof_basal_respiration": 1.8239511317,
+    "oof_sir_respiration": 22.4831808263
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "phase": "Stem_elongation",
+    "depth": "0-20",
+    "oof_bacteria": 132.1751951743,
+    "oof_actual_dehydrogenase": 48.9775568296,
+    "oof_potential_dehydrogenase": 77.2609224341,
+    "oof_basal_respiration": 1.9229585286,
+    "oof_sir_respiration": 28.0423650156
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "phase": "Heading",
+    "depth": "0-20",
+    "oof_bacteria": 128.2379271368,
+    "oof_actual_dehydrogenase": 36.643925875,
+    "oof_potential_dehydrogenase": 71.0290245232,
+    "oof_basal_respiration": 4.2922525817,
+    "oof_sir_respiration": 14.2210726167
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "phase": "Full_maturity",
+    "depth": "0-20",
+    "oof_bacteria": 115.0187165668,
+    "oof_actual_dehydrogenase": 29.9398863552,
+    "oof_potential_dehydrogenase": 65.7745982735,
+    "oof_basal_respiration": 1.639541521,
+    "oof_sir_respiration": 22.8670532356
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "phase": "Tillering",
+    "depth": "20-40",
+    "oof_bacteria": 59.9377507561,
+    "oof_actual_dehydrogenase": 40.0290779878,
+    "oof_potential_dehydrogenase": 74.4376105549,
+    "oof_basal_respiration": 0.9721455459,
+    "oof_sir_respiration": 16.0559087426
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "phase": "Stem_elongation",
+    "depth": "20-40",
+    "oof_bacteria": 58.5424970765,
+    "oof_actual_dehydrogenase": 36.4024475533,
+    "oof_potential_dehydrogenase": 75.0101009547,
+    "oof_basal_respiration": 0.5972377054,
+    "oof_sir_respiration": 26.0030767699
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "phase": "Heading",
+    "depth": "20-40",
+    "oof_bacteria": 50.2963566003,
+    "oof_actual_dehydrogenase": 30.3016574278,
+    "oof_potential_dehydrogenase": 68.116137947,
+    "oof_basal_respiration": 2.5693515989,
+    "oof_sir_respiration": 9.7166691242
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "phase": "Full_maturity",
+    "depth": "20-40",
+    "oof_bacteria": 46.9911358405,
+    "oof_actual_dehydrogenase": 26.4484389186,
+    "oof_potential_dehydrogenase": 65.7277662333,
+    "oof_basal_respiration": 1.2804720336,
+    "oof_sir_respiration": 16.6924860122
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "phase": "Tillering",
+    "depth": "0-20",
+    "oof_bacteria": 154.5043864663,
+    "oof_actual_dehydrogenase": 52.2765043958,
+    "oof_potential_dehydrogenase": 76.3108843913,
+    "oof_basal_respiration": 1.2303417079,
+    "oof_sir_respiration": 20.7673951223
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "phase": "Stem_elongation",
+    "depth": "0-20",
+    "oof_bacteria": 158.7637919303,
+    "oof_actual_dehydrogenase": 50.2597961379,
+    "oof_potential_dehydrogenase": 74.1995885966,
+    "oof_basal_respiration": 1.0446509157,
+    "oof_sir_respiration": 28.9166027237
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "phase": "Heading",
+    "depth": "0-20",
+    "oof_bacteria": 157.1065272172,
+    "oof_actual_dehydrogenase": 52.0565276683,
+    "oof_potential_dehydrogenase": 72.9036438951,
+    "oof_basal_respiration": 3.7174419971,
+    "oof_sir_respiration": 21.8683894231
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "phase": "Full_maturity",
+    "depth": "0-20",
+    "oof_bacteria": 136.1557447996,
+    "oof_actual_dehydrogenase": 31.0663017205,
+    "oof_potential_dehydrogenase": 65.2038119941,
+    "oof_basal_respiration": 1.4119759263,
+    "oof_sir_respiration": 23.9585142487
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "phase": "Tillering",
+    "depth": "20-40",
+    "oof_bacteria": 50.6979782912,
+    "oof_actual_dehydrogenase": 43.7663161093,
+    "oof_potential_dehydrogenase": 74.4516931425,
+    "oof_basal_respiration": 1.1905400724,
+    "oof_sir_respiration": 16.8706331021
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "phase": "Stem_elongation",
+    "depth": "20-40",
+    "oof_bacteria": 49.863890406,
+    "oof_actual_dehydrogenase": 37.2495528536,
+    "oof_potential_dehydrogenase": 73.3566126333,
+    "oof_basal_respiration": 0.5396451418,
+    "oof_sir_respiration": 25.5377853112
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "phase": "Heading",
+    "depth": "20-40",
+    "oof_bacteria": 61.9150405919,
+    "oof_actual_dehydrogenase": 30.8599640617,
+    "oof_potential_dehydrogenase": 70.09255856,
+    "oof_basal_respiration": 2.7044138922,
+    "oof_sir_respiration": 13.4592526551
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "phase": "Full_maturity",
+    "depth": "20-40",
+    "oof_bacteria": 70.0518229512,
+    "oof_actual_dehydrogenase": 25.7064453363,
+    "oof_potential_dehydrogenase": 66.7284663427,
+    "oof_basal_respiration": 0.4782957556,
+    "oof_sir_respiration": 19.2739997006
+  }
+]

@@ -1,0 +1,240 @@
+[
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "ionic_radius_A",
+    "mean_abs_SHAP": 0.0067
+  },
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "Silt",
+    "mean_abs_SHAP": 0.00084
+  },
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "pH",
+    "mean_abs_SHAP": 0.00029
+  },
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "depth_0-20",
+    "mean_abs_SHAP": 0.00029
+  },
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "pK1_hydrolysis",
+    "mean_abs_SHAP": 0.00019
+  },
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "C_org",
+    "mean_abs_SHAP": 6e-05
+  },
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "bioprep_no",
+    "mean_abs_SHAP": 5e-05
+  },
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "electronegativity",
+    "mean_abs_SHAP": 4e-05
+  },
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "Dolomite",
+    "mean_abs_SHAP": 3e-05
+  },
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "EC",
+    "mean_abs_SHAP": 2e-05
+  },
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "biochar_form_powder",
+    "mean_abs_SHAP": 2e-05
+  },
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "Calcite",
+    "mean_abs_SHAP": 0.0
+  },
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "depth_20-40",
+    "mean_abs_SHAP": 0.0
+  },
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "biochar_form_granules",
+    "mean_abs_SHAP": 0.0
+  },
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "biochar_form_none",
+    "mean_abs_SHAP": 0.0
+  },
+  {
+    "block": "Metals_Pooled",
+    "target": "mobile_fraction",
+    "best_model": "XGBoost",
+    "feature": "bioprep_yes",
+    "mean_abs_SHAP": 0.0
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_RCF",
+    "best_model": "Ridge",
+    "feature": "rings",
+    "mean_abs_SHAP": 0.17776
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_RCF",
+    "best_model": "Ridge",
+    "feature": "logKow",
+    "mean_abs_SHAP": 0.08418
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_RCF",
+    "best_model": "Ridge",
+    "feature": "soil_C_org",
+    "mean_abs_SHAP": 0.03668
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_RCF",
+    "best_model": "Ridge",
+    "feature": "biochar_form_none",
+    "mean_abs_SHAP": 0.01409
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_RCF",
+    "best_model": "Ridge",
+    "feature": "biochar_form_granules",
+    "mean_abs_SHAP": 0.00924
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_RCF",
+    "best_model": "Ridge",
+    "feature": "biochar_form_powder",
+    "mean_abs_SHAP": 0.00485
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_RCF",
+    "best_model": "Ridge",
+    "feature": "bioprep_no",
+    "mean_abs_SHAP": 0.00333
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_RCF",
+    "best_model": "Ridge",
+    "feature": "bioprep_yes",
+    "mean_abs_SHAP": 0.00333
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_RCF",
+    "best_model": "Ridge",
+    "feature": "MW",
+    "mean_abs_SHAP": 0.00245
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_TF",
+    "best_model": "RandomForest",
+    "feature": "MW",
+    "mean_abs_SHAP": 0.04621
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_TF",
+    "best_model": "RandomForest",
+    "feature": "logKow",
+    "mean_abs_SHAP": 0.04164
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_TF",
+    "best_model": "RandomForest",
+    "feature": "rings",
+    "mean_abs_SHAP": 0.02905
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_TF",
+    "best_model": "RandomForest",
+    "feature": "soil_C_org",
+    "mean_abs_SHAP": 0.0212
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_TF",
+    "best_model": "RandomForest",
+    "feature": "bioprep_yes",
+    "mean_abs_SHAP": 0.018
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_TF",
+    "best_model": "RandomForest",
+    "feature": "bioprep_no",
+    "mean_abs_SHAP": 0.01783
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_TF",
+    "best_model": "RandomForest",
+    "feature": "biochar_form_none",
+    "mean_abs_SHAP": 0.00771
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_TF",
+    "best_model": "RandomForest",
+    "feature": "biochar_form_granules",
+    "mean_abs_SHAP": 0.00376
+  },
+  {
+    "block": "PAH_Pooled",
+    "target": "log_TF",
+    "best_model": "RandomForest",
+    "feature": "biochar_form_powder",
+    "mean_abs_SHAP": 0.00232
+  }
+]

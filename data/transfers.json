@@ -1,0 +1,1838 @@
+[
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Cu",
+    "BCF": 0.1762135922,
+    "TF": 1.0606060606,
+    "mobile_fraction": 0.0031553398
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Mn",
+    "BCF": 0.0493996777,
+    "TF": 1.2003914852,
+    "mobile_fraction": 0.0183722804
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Ni",
+    "BCF": 0.0788605697,
+    "TF": 0.1197718631,
+    "mobile_fraction": 0.0062968516
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Pb",
+    "BCF": 0.309009009,
+    "TF": 0.1997084548,
+    "mobile_fraction": 0.022972973
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Zn",
+    "BCF": 0.2622194514,
+    "TF": 1.2862577271,
+    "mobile_fraction": 0.0034912718
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Naphthalene",
+    "BCF": 0.4659966499,
+    "TF": 0.5039539899,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Fluorene",
+    "BCF": 0.8036605657,
+    "TF": 0.3636991028,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Phenanthrene",
+    "BCF": 0.3442469598,
+    "TF": 0.2858695652,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Anthracene",
+    "BCF": 0.807486631,
+    "TF": 0.5132450331,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Fluoranthene",
+    "BCF": 0.6109090909,
+    "TF": 0.306547619,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Pyrene",
+    "BCF": 0.6038338658,
+    "TF": 0.3148148148,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benz[a]anthracene",
+    "BCF": 0.6108786611,
+    "TF": 0.3356164384,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[b]fluoranthene",
+    "BCF": 0.4155844156,
+    "TF": 0.34375,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[k]fluoranthene",
+    "BCF": 0.4583333333,
+    "TF": 0.4090909091,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[a]pyrene",
+    "BCF": 0.4071856287,
+    "TF": 0.3235294118,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Dibenz[a,h]anthracene",
+    "BCF": 0.5,
+    "TF": 0.5238095238,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[ghi]perylene",
+    "BCF": 0.2217898833,
+    "TF": 0.4210526316,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Cu",
+    "BCF": 0.190052356,
+    "TF": 1.0606060606,
+    "mobile_fraction": 0.0023560209
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Mn",
+    "BCF": 0.050981289,
+    "TF": 1.2003914852,
+    "mobile_fraction": 0.0154054054
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Ni",
+    "BCF": 0.0819314642,
+    "TF": 0.1197718631,
+    "mobile_fraction": 0.0057632399
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Pb",
+    "BCF": 0.3251184834,
+    "TF": 0.1997084548,
+    "mobile_fraction": 0.0165876777
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Zn",
+    "BCF": 0.2741851369,
+    "TF": 1.2862577271,
+    "mobile_fraction": 0.0028683181
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Naphthalene",
+    "BCF": 0.4659966499,
+    "TF": 0.5039539899,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Fluorene",
+    "BCF": 0.8036605657,
+    "TF": 0.3636991028,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Phenanthrene",
+    "BCF": 0.3442469598,
+    "TF": 0.2858695652,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Anthracene",
+    "BCF": 0.807486631,
+    "TF": 0.5132450331,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Fluoranthene",
+    "BCF": 0.6109090909,
+    "TF": 0.306547619,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Pyrene",
+    "BCF": 0.6038338658,
+    "TF": 0.3148148148,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benz[a]anthracene",
+    "BCF": 0.6108786611,
+    "TF": 0.3356164384,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[b]fluoranthene",
+    "BCF": 0.4155844156,
+    "TF": 0.34375,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[k]fluoranthene",
+    "BCF": 0.4583333333,
+    "TF": 0.4090909091,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[a]pyrene",
+    "BCF": 0.4071856287,
+    "TF": 0.3235294118,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Dibenz[a,h]anthracene",
+    "BCF": 0.5,
+    "TF": 0.5238095238,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Control",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[ghi]perylene",
+    "BCF": 0.2217898833,
+    "TF": 0.4210526316,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Cu",
+    "BCF": 0.1525380711,
+    "TF": 1.153078203,
+    "mobile_fraction": 0.0030456853
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Mn",
+    "BCF": 0.0376744186,
+    "TF": 1.3960363873,
+    "mobile_fraction": 0.0174663403
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Ni",
+    "BCF": 0.0618683002,
+    "TF": 0.1212871287,
+    "mobile_fraction": 0.0059724349
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Pb",
+    "BCF": 0.2008658009,
+    "TF": 0.2521551724,
+    "mobile_fraction": 0.0168831169
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Zn",
+    "BCF": 0.2211779449,
+    "TF": 1.3943342776,
+    "mobile_fraction": 0.0037593985
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Naphthalene",
+    "BCF": 0.4362041467,
+    "TF": 0.3430834857,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Fluorene",
+    "BCF": 0.7033824805,
+    "TF": 0.4025893958,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Phenanthrene",
+    "BCF": 0.2610288729,
+    "TF": 0.514317799,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Anthracene",
+    "BCF": 0.7127429806,
+    "TF": 0.4212121212,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Fluoranthene",
+    "BCF": 0.5623987034,
+    "TF": 0.2680115274,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Pyrene",
+    "BCF": 0.5587808418,
+    "TF": 0.2597402597,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benz[a]anthracene",
+    "BCF": 0.5559701493,
+    "TF": 0.2684563758,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[b]fluoranthene",
+    "BCF": 0.3091334895,
+    "TF": 0.2878787879,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[k]fluoranthene",
+    "BCF": 0.3333333333,
+    "TF": 0.4285714286,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[a]pyrene",
+    "BCF": 0.3169398907,
+    "TF": 0.3017241379,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Dibenz[a,h]anthracene",
+    "BCF": 0.4255319149,
+    "TF": 0.55,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[ghi]perylene",
+    "BCF": 0.1141868512,
+    "TF": 0.3333333333,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Cu",
+    "BCF": 0.1544987147,
+    "TF": 1.153078203,
+    "mobile_fraction": 0.0025706941
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Mn",
+    "BCF": 0.038587547,
+    "TF": 1.3960363873,
+    "mobile_fraction": 0.0147304639
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Ni",
+    "BCF": 0.0647435897,
+    "TF": 0.1212871287,
+    "mobile_fraction": 0.0052884615
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Pb",
+    "BCF": 0.2109090909,
+    "TF": 0.2521551724,
+    "mobile_fraction": 0.0122727273
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Zn",
+    "BCF": 0.23564753,
+    "TF": 1.3943342776,
+    "mobile_fraction": 0.0028037383
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Naphthalene",
+    "BCF": 0.4362041467,
+    "TF": 0.3430834857,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Fluorene",
+    "BCF": 0.7033824805,
+    "TF": 0.4025893958,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Phenanthrene",
+    "BCF": 0.2610288729,
+    "TF": 0.514317799,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Anthracene",
+    "BCF": 0.7127429806,
+    "TF": 0.4212121212,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Fluoranthene",
+    "BCF": 0.5623987034,
+    "TF": 0.2680115274,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Pyrene",
+    "BCF": 0.5587808418,
+    "TF": 0.2597402597,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benz[a]anthracene",
+    "BCF": 0.5559701493,
+    "TF": 0.2684563758,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[b]fluoranthene",
+    "BCF": 0.3091334895,
+    "TF": 0.2878787879,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[k]fluoranthene",
+    "BCF": 0.3333333333,
+    "TF": 0.4285714286,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[a]pyrene",
+    "BCF": 0.3169398907,
+    "TF": 0.3017241379,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Dibenz[a,h]anthracene",
+    "BCF": 0.4255319149,
+    "TF": 0.55,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[ghi]perylene",
+    "BCF": 0.1141868512,
+    "TF": 0.3333333333,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Cu",
+    "BCF": 0.15839599,
+    "TF": 1.1756329114,
+    "mobile_fraction": 0.0030075188
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Mn",
+    "BCF": 0.0438963211,
+    "TF": 1.2422857143,
+    "mobile_fraction": 0.0184489967
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Ni",
+    "BCF": 0.07765625,
+    "TF": 0.1167002012,
+    "mobile_fraction": 0.00640625
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Pb",
+    "BCF": 0.2518518519,
+    "TF": 0.2279411765,
+    "mobile_fraction": 0.0222222222
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Zn",
+    "BCF": 0.2511780105,
+    "TF": 1.294945284,
+    "mobile_fraction": 0.0036649215
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Naphthalene",
+    "BCF": 0.418387553,
+    "TF": 0.4022988506,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Fluorene",
+    "BCF": 0.7023754075,
+    "TF": 0.4045092838,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Phenanthrene",
+    "BCF": 0.2397418165,
+    "TF": 0.6615384615,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Anthracene",
+    "BCF": 0.7178329571,
+    "TF": 0.4182389937,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Fluoranthene",
+    "BCF": 0.5620689655,
+    "TF": 0.2607361963,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Pyrene",
+    "BCF": 0.5592705167,
+    "TF": 0.2635869565,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benz[a]anthracene",
+    "BCF": 0.5714285714,
+    "TF": 0.2847222222,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[b]fluoranthene",
+    "BCF": 0.3146341463,
+    "TF": 0.3023255814,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[k]fluoranthene",
+    "BCF": 0.37,
+    "TF": 0.3783783784,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[a]pyrene",
+    "BCF": 0.3087818697,
+    "TF": 0.2844036697,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Dibenz[a,h]anthracene",
+    "BCF": 0.3636363636,
+    "TF": 0.4375,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[ghi]perylene",
+    "BCF": 0.1166077739,
+    "TF": 0.4242424242,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Cu",
+    "BCF": 0.1726775956,
+    "TF": 1.1756329114,
+    "mobile_fraction": 0.0019125683
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Mn",
+    "BCF": 0.0450837269,
+    "TF": 1.2422857143,
+    "mobile_fraction": 0.015495921
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Ni",
+    "BCF": 0.0808130081,
+    "TF": 0.1167002012,
+    "mobile_fraction": 0.0061788618
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Pb",
+    "BCF": 0.2653658537,
+    "TF": 0.2279411765,
+    "mobile_fraction": 0.0156097561
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Zn",
+    "BCF": 0.2531662269,
+    "TF": 1.294945284,
+    "mobile_fraction": 0.0022427441
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Naphthalene",
+    "BCF": 0.418387553,
+    "TF": 0.4022988506,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Fluorene",
+    "BCF": 0.7023754075,
+    "TF": 0.4045092838,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Phenanthrene",
+    "BCF": 0.2397418165,
+    "TF": 0.6615384615,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Anthracene",
+    "BCF": 0.7178329571,
+    "TF": 0.4182389937,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Fluoranthene",
+    "BCF": 0.5620689655,
+    "TF": 0.2607361963,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Pyrene",
+    "BCF": 0.5592705167,
+    "TF": 0.2635869565,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benz[a]anthracene",
+    "BCF": 0.5714285714,
+    "TF": 0.2847222222,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[b]fluoranthene",
+    "BCF": 0.3146341463,
+    "TF": 0.3023255814,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[k]fluoranthene",
+    "BCF": 0.37,
+    "TF": 0.3783783784,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[a]pyrene",
+    "BCF": 0.3087818697,
+    "TF": 0.2844036697,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Dibenz[a,h]anthracene",
+    "BCF": 0.3636363636,
+    "TF": 0.4375,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[ghi]perylene",
+    "BCF": 0.1166077739,
+    "TF": 0.4242424242,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Cu",
+    "BCF": 0.1862407862,
+    "TF": 1.0303430079,
+    "mobile_fraction": 0.0044226044
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Mn",
+    "BCF": 0.0582014988,
+    "TF": 1.0987124464,
+    "mobile_fraction": 0.0192714405
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Ni",
+    "BCF": 0.0944272446,
+    "TF": 0.1180327869,
+    "mobile_fraction": 0.007120743
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Pb",
+    "BCF": 0.3136563877,
+    "TF": 0.2092696629,
+    "mobile_fraction": 0.0255506608
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Zn",
+    "BCF": 0.3181233933,
+    "TF": 1.1026262626,
+    "mobile_fraction": 0.0042416452
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Naphthalene",
+    "BCF": 0.3542319749,
+    "TF": 0.7935103245,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Fluorene",
+    "BCF": 0.988027366,
+    "TF": 0.3421811887,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Phenanthrene",
+    "BCF": 0.3458673288,
+    "TF": 0.5025641026,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Anthracene",
+    "BCF": 0.7082152975,
+    "TF": 0.4,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Fluoranthene",
+    "BCF": 0.5078125,
+    "TF": 0.25,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Pyrene",
+    "BCF": 0.5057660626,
+    "TF": 0.2508143322,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benz[a]anthracene",
+    "BCF": 0.5181818182,
+    "TF": 0.2456140351,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[b]fluoranthene",
+    "BCF": 0.3093922652,
+    "TF": 0.25,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[k]fluoranthene",
+    "BCF": 0.3369565217,
+    "TF": 0.2580645161,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[a]pyrene",
+    "BCF": 0.3099041534,
+    "TF": 0.2474226804,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Dibenz[a,h]anthracene",
+    "BCF": 0.4390243902,
+    "TF": 0.2777777778,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[ghi]perylene",
+    "BCF": 0.1344537815,
+    "TF": 0.25,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Cu",
+    "BCF": 0.1973958333,
+    "TF": 1.0303430079,
+    "mobile_fraction": 0.0041666667
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Mn",
+    "BCF": 0.0591620821,
+    "TF": 1.0987124464,
+    "mobile_fraction": 0.0168091409
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Ni",
+    "BCF": 0.0972886762,
+    "TF": 0.1180327869,
+    "mobile_fraction": 0.006539075
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Pb",
+    "BCF": 0.3251141553,
+    "TF": 0.2092696629,
+    "mobile_fraction": 0.0182648402
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Zn",
+    "BCF": 0.3340080972,
+    "TF": 1.1026262626,
+    "mobile_fraction": 0.0035087719
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Naphthalene",
+    "BCF": 0.3542319749,
+    "TF": 0.7935103245,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Fluorene",
+    "BCF": 0.988027366,
+    "TF": 0.3421811887,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Phenanthrene",
+    "BCF": 0.3458673288,
+    "TF": 0.5025641026,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Anthracene",
+    "BCF": 0.7082152975,
+    "TF": 0.4,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Fluoranthene",
+    "BCF": 0.5078125,
+    "TF": 0.25,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Pyrene",
+    "BCF": 0.5057660626,
+    "TF": 0.2508143322,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benz[a]anthracene",
+    "BCF": 0.5181818182,
+    "TF": 0.2456140351,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[b]fluoranthene",
+    "BCF": 0.3093922652,
+    "TF": 0.25,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[k]fluoranthene",
+    "BCF": 0.3369565217,
+    "TF": 0.2580645161,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[a]pyrene",
+    "BCF": 0.3099041534,
+    "TF": 0.2474226804,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Dibenz[a,h]anthracene",
+    "BCF": 0.4390243902,
+    "TF": 0.2777777778,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[ghi]perylene",
+    "BCF": 0.1344537815,
+    "TF": 0.25,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Cu",
+    "BCF": 0.1837905237,
+    "TF": 1.0298507463,
+    "mobile_fraction": 0.0039900249
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Mn",
+    "BCF": 0.0535790304,
+    "TF": 1.1269035533,
+    "mobile_fraction": 0.0181986598
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Ni",
+    "BCF": 0.0955177743,
+    "TF": 0.1116504854,
+    "mobile_fraction": 0.0075734158
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Pb",
+    "BCF": 0.3296803653,
+    "TF": 0.1980609418,
+    "mobile_fraction": 0.0260273973
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Zn",
+    "BCF": 0.2974968711,
+    "TF": 1.1724863273,
+    "mobile_fraction": 0.0043804756
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Naphthalene",
+    "BCF": 0.4085868638,
+    "TF": 0.6805845511,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Fluorene",
+    "BCF": 0.6030571992,
+    "TF": 0.3499591169,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Phenanthrene",
+    "BCF": 0.2160201362,
+    "TF": 0.830020562,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Anthracene",
+    "BCF": 0.612244898,
+    "TF": 0.35,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Fluoranthene",
+    "BCF": 0.5078809107,
+    "TF": 0.2,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Pyrene",
+    "BCF": 0.5085536547,
+    "TF": 0.1987767584,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benz[a]anthracene",
+    "BCF": 0.5098039216,
+    "TF": 0.2,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[b]fluoranthene",
+    "BCF": 0.2134292566,
+    "TF": 0.202247191,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[k]fluoranthene",
+    "BCF": 0.27,
+    "TF": 0.1851851852,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[a]pyrene",
+    "BCF": 0.215339233,
+    "TF": 0.2054794521,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Dibenz[a,h]anthracene",
+    "BCF": 0.2608695652,
+    "TF": 0.1666666667,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[ghi]perylene",
+    "BCF": 0.1115241636,
+    "TF": 0.2,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Cu",
+    "BCF": 0.1919270833,
+    "TF": 1.0298507463,
+    "mobile_fraction": 0.0028645833
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Mn",
+    "BCF": 0.055754717,
+    "TF": 1.1269035533,
+    "mobile_fraction": 0.0161320755
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Ni",
+    "BCF": 0.0984076433,
+    "TF": 0.1116504854,
+    "mobile_fraction": 0.0068471338
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Pb",
+    "BCF": 0.3454545455,
+    "TF": 0.1980609418,
+    "mobile_fraction": 0.0186602871
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Zn",
+    "BCF": 0.3047435897,
+    "TF": 1.1724863273,
+    "mobile_fraction": 0.0030769231
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Naphthalene",
+    "BCF": 0.4085868638,
+    "TF": 0.6805845511,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Fluorene",
+    "BCF": 0.6030571992,
+    "TF": 0.3499591169,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Phenanthrene",
+    "BCF": 0.2160201362,
+    "TF": 0.830020562,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Anthracene",
+    "BCF": 0.612244898,
+    "TF": 0.35,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Fluoranthene",
+    "BCF": 0.5078809107,
+    "TF": 0.2,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Pyrene",
+    "BCF": 0.5085536547,
+    "TF": 0.1987767584,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benz[a]anthracene",
+    "BCF": 0.5098039216,
+    "TF": 0.2,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[b]fluoranthene",
+    "BCF": 0.2134292566,
+    "TF": 0.202247191,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[k]fluoranthene",
+    "BCF": 0.27,
+    "TF": 0.1851851852,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[a]pyrene",
+    "BCF": 0.215339233,
+    "TF": 0.2054794521,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Dibenz[a,h]anthracene",
+    "BCF": 0.2608695652,
+    "TF": 0.1666666667,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_powder",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[ghi]perylene",
+    "BCF": 0.1115241636,
+    "TF": 0.2,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Cu",
+    "BCF": 0.1727923628,
+    "TF": 1.0925414365,
+    "mobile_fraction": 0.0035799523
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Mn",
+    "BCF": 0.0547760569,
+    "TF": 1.2054103622,
+    "mobile_fraction": 0.0194390959
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Ni",
+    "BCF": 0.0951145038,
+    "TF": 0.1123595506,
+    "mobile_fraction": 0.0071755725
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Pb",
+    "BCF": 0.3366197183,
+    "TF": 0.2036262204,
+    "mobile_fraction": 0.0253521127
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "Metal",
+    "contaminant": "Zn",
+    "BCF": 0.3089399745,
+    "TF": 1.1401405539,
+    "mobile_fraction": 0.0042145594
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Naphthalene",
+    "BCF": 0.3557154277,
+    "TF": 0.4808988764,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Fluorene",
+    "BCF": 0.4938664244,
+    "TF": 0.8095676173,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Phenanthrene",
+    "BCF": 0.1768488746,
+    "TF": 0.9289256198,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Anthracene",
+    "BCF": 0.6096256684,
+    "TF": 0.350877193,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Fluoranthene",
+    "BCF": 0.5055762082,
+    "TF": 0.1985294118,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Pyrene",
+    "BCF": 0.5089141005,
+    "TF": 0.2006369427,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benz[a]anthracene",
+    "BCF": 0.3699421965,
+    "TF": 0.203125,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[b]fluoranthene",
+    "BCF": 0.2064676617,
+    "TF": 0.2048192771,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[k]fluoranthene",
+    "BCF": 0.2688172043,
+    "TF": 0.2,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[a]pyrene",
+    "BCF": 0.2218934911,
+    "TF": 0.2,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Dibenz[a,h]anthracene",
+    "BCF": 0.3571428571,
+    "TF": 0.2,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "0-20",
+    "type": "PAH",
+    "contaminant": "Benzo[ghi]perylene",
+    "BCF": 0.126394052,
+    "TF": 0.2058823529,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Cu",
+    "BCF": 0.1910290237,
+    "TF": 1.0925414365,
+    "mobile_fraction": 0.0034300792
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Mn",
+    "BCF": 0.0559230769,
+    "TF": 1.2054103622,
+    "mobile_fraction": 0.0168846154
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Ni",
+    "BCF": 0.1001607717,
+    "TF": 0.1123595506,
+    "mobile_fraction": 0.0064308682
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Pb",
+    "BCF": 0.3603015075,
+    "TF": 0.2036262204,
+    "mobile_fraction": 0.0180904523
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "Metal",
+    "contaminant": "Zn",
+    "BCF": 0.3182894737,
+    "TF": 1.1401405539,
+    "mobile_fraction": 0.0031578947
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Naphthalene",
+    "BCF": 0.3557154277,
+    "TF": 0.4808988764,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Fluorene",
+    "BCF": 0.4938664244,
+    "TF": 0.8095676173,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Phenanthrene",
+    "BCF": 0.1768488746,
+    "TF": 0.9289256198,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Anthracene",
+    "BCF": 0.6096256684,
+    "TF": 0.350877193,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Fluoranthene",
+    "BCF": 0.5055762082,
+    "TF": 0.1985294118,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Pyrene",
+    "BCF": 0.5089141005,
+    "TF": 0.2006369427,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benz[a]anthracene",
+    "BCF": 0.3699421965,
+    "TF": 0.203125,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[b]fluoranthene",
+    "BCF": 0.2064676617,
+    "TF": 0.2048192771,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[k]fluoranthene",
+    "BCF": 0.2688172043,
+    "TF": 0.2,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[a]pyrene",
+    "BCF": 0.2218934911,
+    "TF": 0.2,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Dibenz[a,h]anthracene",
+    "BCF": 0.3571428571,
+    "TF": 0.2,
+    "mobile_fraction": 0.0
+  },
+  {
+    "treatment": "Bioprep_Biochar_granules",
+    "depth": "20-40",
+    "type": "PAH",
+    "contaminant": "Benzo[ghi]perylene",
+    "BCF": 0.126394052,
+    "TF": 0.2058823529,
+    "mobile_fraction": 0.0
+  }
+]
